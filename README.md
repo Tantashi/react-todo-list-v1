@@ -9,7 +9,7 @@ This is my first web application built with **React** and **SCSS**. I tried to r
 
 ## Preview
 
->  *Совет: чтобы вставить сюда скриншот прямо на сайте GitHub, просто перетащи картинку из папки на компьютере в это текстовое поле — GitHub сам загрузит её и сгенерирует ссылку.*
+> <img width="628" height="628" alt="image" src="https://github.com/user-attachments/assets/940d2700-1f7c-47ff-9ec2-4df791971c2f" />
 
 ---
 
