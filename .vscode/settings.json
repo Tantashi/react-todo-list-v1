@@ -1,0 +1,6 @@
+{
+    "cssVariables.lookupFiles": [
+        "**/*.css",
+        "**/*.scss"
+    ]
+}
