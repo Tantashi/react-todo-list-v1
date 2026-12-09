@@ -3,7 +3,7 @@
 **Hi there!**  
 This is my first web application built with **React** and **SCSS**. I tried to replicate a clean **Neumorphism (Soft UI)** design inspired by Pinterest, focusing on tactile shadows and smooth micro-animations.
 
-**Live Demo:** [Take a look here](#) *(вставь сюда ссылку на сайт, когда задеплоишь)*
+**Live Demo:** [Take a look here](#) 
 
 ---
 
