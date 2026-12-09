@@ -1,22 +1,19 @@
-# ✨ Neumorphism To-Do List
+# To-Do List
 
-![React](https://shields.io)
-![SCSS](https://shields.io)
-
-👋 **Hi there!**  
+**Hi there!**  
 This is my first web application built with **React** and **SCSS**. I tried to replicate a clean **Neumorphism (Soft UI)** design inspired by Pinterest, focusing on tactile shadows and smooth micro-animations.
 
-🔗 **Live Demo:** [Take a look here](#) *(вставь сюда ссылку на сайт, когда задеплоишь)*
+**Live Demo:** [Take a look here](#) *(вставь сюда ссылку на сайт, когда задеплоишь)*
 
 ---
 
-## 🖼️ Preview
+## Preview
 
-> 💡 *Совет: чтобы вставить сюда скриншот прямо на сайте GitHub, просто перетащи картинку из папки на компьютере в это текстовое поле — GitHub сам загрузит её и сгенерирует ссылку.*
+>  *Совет: чтобы вставить сюда скриншот прямо на сайте GitHub, просто перетащи картинку из папки на компьютере в это текстовое поле — GitHub сам загрузит её и сгенерирует ссылку.*
 
 ---
 
-## 🚀 Features
+## Features
 
 * **Add & Delete Tasks** — smooth spring animations when adding or removing items.
 * **Interactive Completion** — tactile "pressed-in" (`inset`) shadow effect when a task is marked as done.
@@ -24,7 +21,7 @@ This is my first web application built with **React** and **SCSS**. I tried to r
 
 ---
 
-## 🛠️ Run Locally
+## Run Locally
 
 ```bash
 # Clone the repository
@@ -42,4 +39,4 @@ npm start
 
 ---
 
-Thanks for your time! Have a great day 🙌
+Thanks for your time! Have a great day 
