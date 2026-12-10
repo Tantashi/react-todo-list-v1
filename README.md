@@ -25,7 +25,7 @@ This is my first web application built with **React** and **SCSS**. I tried to r
 
 ```bash
 # Clone the repository
-git clone https://github.com
+git clone https://github.com/Tartashi/react-todo-list-v1/
 
 # Go to the project directory
 cd react-todo-list-v1
